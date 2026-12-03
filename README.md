@@ -45,6 +45,11 @@ The project also includes CLIP fine-tuning and an evaluation pipeline to measure
 ---
 
 ## Main Architecture
+### Modular Architecture
+
+<p align="center">
+  <img src="doc/ModularArchitecture.png" alt="Architecture" width="35%">
+</p>
 
 ### Conversational AI Agent
 
