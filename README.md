@@ -70,9 +70,9 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A[Import or upload products] --> B[Images on disk + metadata in SQLite]
+    A[Upload images] --> B[Images on disk + metadata in SQLite]
     B --> C[CLIP image encoder]
-    C --> D[(Chroma image vectors)]
+    C --> D[(Image vectors in ChromaDB)]
 ```
 
 ### Product Search
@@ -80,9 +80,9 @@ flowchart LR
 ```mermaid
 flowchart LR
     A[Search query] --> B[CLIP text encoder]
-    B --> C[Cosine search in Chroma]
-    C --> D[Load product metadata from SQLite]
-    D --> E[Ranked product cards]
+    B --> C[Cosine search in ChromaDB]
+    C --> D[Load metadata from SQLite]
+    D --> E[Show results]
 ```
 
 **Model:** `openai/clip-vit-base-patch32` for normalized 512-dimensional embeddings. DeepSeek (`deepseek-flash`) for conversation and tool calling.
